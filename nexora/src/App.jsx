@@ -15,7 +15,7 @@ import { CartProvider } from './context/CartContext';
 function App() {
   return (
     <CartProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <div className="min-h-screen bg-black selection:bg-blue-600/30 selection:text-white antialiased">
           <Navbar />
           <main>
